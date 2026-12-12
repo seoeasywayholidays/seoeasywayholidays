@@ -4,33 +4,43 @@
 
 ![Easy Way Holidays Pvt. Ltd. logo](easy-way-holidays-logo.png)
 
-We are a travel agency based in Laxmi Nagar, New Delhi. We help couples, honeymooners, families and groups plan Goa holidays from Delhi around their dates, hotel preferences and budget.
+Easy Way Holidays Pvt. Ltd. is a travel agency in Laxmi Nagar, New Delhi. We help travellers compare domestic and international holidays around their dates, trip length, hotel preferences and budget.
 
-[Official website](https://www.easywayholidays.com/) · [Goa tour packages from Delhi](https://www.easywayholidays.com/holidays-india/goa/from-delhi)
+[Visit our official website](https://www.easywayholidays.com/)
 
-## Planning your Goa holiday
+## Goa holidays
 
-- Discuss hotel areas, room requirements and meal plans for your stay.
-- Enquire about North Goa and South Goa sightseeing.
-- Ask about airport-to-hotel transfers.
-- Share requirements for a honeymoon, family holiday, group trip or budget stay.
-- Dudhsagar arrangements depend on availability and written confirmation.
+Explore [Goa tour packages](https://www.easywayholidays.com/holidays-india/goa) for a beach break, honeymoon, family holiday or group trip. Compare the actual itinerary for hotel nights, meal plans, North and South Goa sightseeing and airport transfers. Dudhsagar and Grand Island options depend on the selected itinerary, operating conditions and written confirmation.
 
-For a suitable quote, share your travel dates, number of nights, guests, children’s ages, rooms, preferred hotel area, interests and budget. Flights are included only when the selected written quote explicitly confirms them.
+## Kerala holidays
 
-Before booking, confirm the itinerary, inclusions, exclusions, final total including compulsory taxes and fees, payment terms and cancellation conditions in writing.
+Compare [Kerala tour packages](https://www.easywayholidays.com/holidays-india/kerala) with routes involving Munnar, Thekkady, Alleppey and Kovalam. Some longer itineraries extend to Kanyakumari or Rameshwaram. Check the selected itinerary for hotel nights, any houseboat stay, meals, pickup point and sightseeing inclusions.
+
+## More destinations on our website
+
+Domestic holidays include [Himachal](https://www.easywayholidays.com/holidays-india/himachal-tour-package), [Rajasthan](https://www.easywayholidays.com/holidays-india/rajasthan), [Kashmir](https://www.easywayholidays.com/holidays-india/kashmir) and the [Golden Triangle](https://www.easywayholidays.com/holidays-india/golden-triangle). International holiday pages cover [Bali](https://www.easywayholidays.com/holidays-international/bali), [Thailand](https://www.easywayholidays.com/holidays-international/thailand), [Dubai](https://www.easywayholidays.com/holidays-international/dubai) and [Nepal](https://www.easywayholidays.com/holidays-international/nepal). Please review the destination page and request the current itinerary for your dates.
+
+## Hotels, sightseeing and vehicles
+
+Ask about hotel options, room and meal preferences, sightseeing and airport transfers for your selected itinerary. For chauffeur-driven travel, our website lists [SUV](https://www.easywayholidays.com/vehicle/suv) and [Tempo Traveller](https://www.easywayholidays.com/vehicle/tempo-traveller) options, including 9-seater and 12-seater vehicles. Confirm the vehicle, route, hours, luggage capacity and charges for your trip.
+
+## Request a suitable quote
+
+Share your travel dates, destination, departure/arrival point, number of nights, adults and children, children’s ages, room needs, interests and budget.
+
+Flights, meals, houseboats, activity tickets and private sightseeing are included only when the selected written quote explicitly confirms them. Before payment, confirm the itinerary, inclusions, exclusions, final total including compulsory taxes and fees, payment terms and cancellation conditions in writing.
 
 ## Company profile PDF
 
-[Read or download our company profile](https://github.com/seoeasywayholidays/seoeasywayholidays/blob/main/easy-way-holidays-company-profile.pdf)
+[Read our company profile PDF](https://github.com/seoeasywayholidays/seoeasywayholidays/blob/main/easy-way-holidays-company-profile.pdf)
 
-## Contact
+## Contact Easy Way Holidays
 
-- **Phone:** +91 7004197928
-- **Email:** info@easywayholidays.com
-- **WhatsApp:** [Send an enquiry](https://wa.me/917004197928)
-- **Office hours:** Daily, 8 AM–10 PM IST
-- **Office:** Ground Floor, A-48/55, opposite V3S Mall, Veer Savarkar Block, Guru Nanak Pura, Laxmi Nagar, New Delhi, Delhi 110092, India. Our office is opposite V3S Mall.
-- **Instagram:** [Easy Way Holidays](https://www.instagram.com/easywayholidays__official/)
+- Phone: **+91 7004197928**
+- Email: **info@easywayholidays.com**
+- [WhatsApp enquiries](https://wa.me/917004197928)
+- Office hours: **Daily, 8 AM–10 PM IST**
+- Office: **Ground Floor, A-48/55, opposite V3S Mall, Veer Savarkar Block, Guru Nanak Pura, Laxmi Nagar, New Delhi, Delhi 110092, India.**
+- [Instagram](https://www.instagram.com/easywayholidays__official/)
 
 [Privacy policy](https://www.easywayholidays.com/privacy-policy)
